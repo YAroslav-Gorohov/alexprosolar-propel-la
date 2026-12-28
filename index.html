@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Propel Pre-Paid solar in Southern California with Evolution Energy. Enphase equipment, ownership after 5 years, fixed payments with no escalator. LADWP and SCE guidance. Ask Alex to check eligibility."
+    />
+    <title>Propel Pre-Paid Solar in Southern California | Evolution Energy — Alex</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+            colors: {
+              solar: {
+                50: '#FFFBEB', 100: '#FEF3C7', 200: '#FDE68A', 300: '#FCD34D',
+                400: '#FBBF24', 500: '#F59E0B', 600: '#D97706', 700: '#B45309',
+                800: '#92400E',
+              },
+              sky: {
+                50: '#EFF6FF', 100: '#DBEAFE', 200: '#BFDBFE', 300: '#93C5FD',
+                400: '#60A5FA', 500: '#3B82F6', 600: '#2563EB', 700: '#1D4ED8',
+                800: '#1E40AF', 900: '#1E3A8A',
+              },
+              ink: {
+                900: '#111827', 800: '#1F2937', 700: '#374151',
+                600: '#4B5563', 500: '#6B7280',
+              },
+            },
+            boxShadow: {
+              warm: '0 10px 40px -10px rgba(245, 158, 11, 0.35)',
+              sky: '0 10px 40px -10px rgba(59, 130, 246, 0.35)',
+              card: '0 4px 24px -8px rgba(17, 24, 39, 0.12)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Inter', system-ui, sans-serif; }
+
+      /* WCAG 2.4.7 — visible keyboard focus */
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      summary:focus-visible,
+      [tabindex]:focus-visible {
+        outline: 3px solid #1D4ED8;
+        outline-offset: 2px;
+        border-radius: 6px;
+      }
+      footer a:focus-visible,
+      .bg-ink-900 a:focus-visible,
+      .bg-ink-900 button:focus-visible,
+      .bg-ink-900 summary:focus-visible {
+        outline-color: #FCD34D;
+      }
+
+      /* Range slider — track/thumb contrast >= 3:1 */
+      input[type='range'] {
+        -webkit-appearance: none;
+        appearance: none;
+        height: 10px;
+        border-radius: 9999px;
+        background: #1E40AF;
+        border: 1px solid #1E3A8A;
+      }
+      input[type='range']::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: #FBBF24;
+        border: 3px solid #111827;
+        box-shadow: 0 2px 8px rgba(17, 24, 39, 0.5);
+        cursor: pointer;
+      }
+      input[type='range']::-moz-range-thumb {
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: #FBBF24;
+        border: 3px solid #111827;
+        box-shadow: 0 2px 8px rgba(17, 24, 39, 0.5);
+        cursor: pointer;
+      }
+
+      /* FAQ — no max-height clipping at 200% zoom */
+      details > summary .chevron { transition: transform 0.25s ease; }
+      details[open] > summary .chevron { transform: rotate(180deg); }
+      details > .faq-body {
+        padding: 0 1.25rem 1.25rem 4.25rem;
+        overflow: visible;
+      }
+
+      .animate-fade-up { animation: fadeUp 0.7s ease-out both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-float { animation: float 6s ease-in-out infinite; }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+
+      /* Third-party OpenSolar widget contrast safeguards */
+      #opensolar-widget input,
+      #opensolar-widget textarea {
+        border: 1px solid #4B5563 !important;
+        color: #111827 !important;
+        background-color: #FFFFFF !important;
+      }
+      #opensolar-widget button,
+      #opensolar-widget input[type="submit"] {
+        background-color: #15803D !important;
+        color: #FFFFFF !important;
+        font-weight: 700 !important;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-ink-800 antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[100] focus:rounded-lg focus:bg-ink-900 focus:px-4 focus:py-2 focus:text-white"
+    >
+      Skip to main content
+    </a>
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
+        <a href="#main-content" class="flex items-center gap-2 font-bold text-ink-900">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-solar-700 text-white shadow-warm">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+          <span class="text-lg">Alex</span>
+          <span class="hidden text-sm font-normal text-ink-600 sm:inline">· Solar Expert · Evolution Energy</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <span class="hidden items-center gap-1.5 rounded-full bg-solar-50 px-3 py-1.5 text-xs font-semibold text-solar-800 ring-1 ring-solar-300 md:inline-flex">
+            <span aria-hidden="true">★</span> 5.0 EnergySage · Elite Installer
+          </span>
+          <a
+            href="#calculator"
+            class="inline-flex items-center gap-2 rounded-full bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sky transition-all hover:bg-sky-700"
+          >
+            Contact me
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-solar-50 via-white to-white">
+        <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-solar-300/40 blur-3xl"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute -left-20 top-40 h-64 w-64 rounded-full bg-sky-200/40 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20 lg:py-24">
+          <div class="grid items-center gap-10 lg:grid-cols-2">
+            <div class="order-1 lg:order-2">
+              <div class="relative mx-auto max-w-sm lg:max-w-md">
+                <div class="absolute inset-0 -rotate-3 rounded-[2rem] bg-solar-400/30"></div>
+                <img
+                  src="https://iili.io/CtuzDG4.jpg"
+                  alt="Alex, solar expert at Evolution Energy"
+                  class="relative aspect-[4/5] w-full rounded-[2rem] border-4 border-white object-cover shadow-warm"
+                  width="480"
+                  height="600"
+                />
+                <div class="absolute -bottom-4 -left-4 animate-float rounded-2xl bg-white px-4 py-3 shadow-card sm:-left-6">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2v2M14 2v2M16 8a4 4 0 1 0-8 0M2 18a6 6 0 0 1 12 0M16 18a4 4 0 0 0 4-4M18 18a6 6 0 0 0-6-6M22 18a6 6 0 0 1-6-6"/></svg>
+                    <div class="text-left">
+                      <p class="text-xs text-ink-600">Avg. savings</p>
+                      <p class="font-bold text-ink-900">up to 30–40%</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-2 lg:order-1 animate-fade-up">
+              <span class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-4 py-1.5 text-sm font-semibold text-sky-800">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                Prepaid TPO · 0% escalator · Ownership in 5 years
+              </span>
+
+              <h1 class="mt-5 text-3xl font-bold leading-tight text-ink-900 sm:text-4xl lg:text-5xl">
+                Save up to 30–40% on solar.
+                <span class="text-solar-800">
+                  Propel Pre-Paid with ownership after 5 years.
+                </span>
+              </h1>
+
+              <p class="mt-5 max-w-xl text-lg text-ink-700">
+                I'm Alex, manager at Evolution Energy in Downey, CA. I'll personally check if your home qualifies for Propel Pre-Paid — a prepaid third-party ownership program built on Enphase equipment. Lower rate than the utility, fixed payments with no monthly escalator, and the system becomes yours after year 5. Free, no obligation.
+              </p>
+
+              <!-- Интерактивные бейджи доверия -->
+              <div class="mt-6 flex flex-wrap items-center gap-2 text-xs font-semibold text-ink-800">
+                <button
+                  type="button"
+                  class="inline-flex items-center gap-1 rounded-full bg-solar-50 px-3 py-2 ring-1 ring-solar-300 transition hover:bg-solar-100 hover:ring-solar-500 focus-visible:ring-2 focus-visible:ring-sky-700"
+                  data-trust="energysage"
+                  aria-haspopup="dialog"
+                >
+                  <span class="text-solar-700" aria-hidden="true">★★★★★</span>
+                  5.0 · 127 EnergySage reviews
+                </button>
+
+                <button
+                  type="button"
+                  class="inline-flex items-center gap-1 rounded-full bg-sky-50 px-3 py-2 ring-1 ring-sky-300 transition hover:bg-sky-100 hover:ring-sky-500 focus-visible:ring-2 focus-visible:ring-sky-700"
+                  data-trust="elite"
+                  aria-haspopup="dialog"
+                >
+                  <span aria-hidden="true">🛡️</span>
+                  Elite Installer · Screened &amp; Verified
+                </button>
+
+                <button
+                  type="button"
+                  class="inline-flex items-center gap-1 rounded-full bg-gray-50 px-3 py-2 ring-1 ring-gray-300 transition hover:bg-gray-100 hover:ring-gray-500 focus-visible:ring-2 focus-visible:ring-sky-700"
+                  data-trust="google"
+                  aria-haspopup="dialog"
+                >
+                  <span aria-hidden="true">★</span>
+                  4.5 Google · 63 reviews
+                </button>
+              </div>
+
+              <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <a
+                  href="#calculator"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-green-700 px-7 py-3.5 text-base font-semibold text-white shadow-md transition-all hover:bg-green-800"
+                >
+                  Check my qualification
+                </a>
+                <a href="#how" class="inline-flex items-center justify-center gap-2 px-4 py-3 text-base font-semibold text-sky-700 hover:text-sky-800">
+                  See how Propel works
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="animate-bounce" aria-hidden="true" focusable="false"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY ME / EVOLUTION ENERGY -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Why work with me</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">
+              Why homeowners ask Alex to run the numbers
+            </h2>
+            <p class="mt-4 text-lg text-ink-600">
+              Evolution Energy is a Downey, CA based licensed electrical contractor (CSLB #944493), serving Southern California since 2009 with 1,500+ systems installed across a ~50-mile radius.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-3">
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">I do the math myself</h3>
+              <p class="mt-3 text-base text-ink-600">
+                You share your address, utility, and electric bill — I model the Propel Pre-Paid offer for your home. No middlemen, no scripted sales pitch.
+              </p>
+            </article>
+
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">Built on Enphase</h3>
+              <p class="mt-3 text-base text-ink-600">
+                Propel projects must use Enphase microinverters and Enphase battery storage, plus approved panels. We install Enphase equipment and confirm eligibility before you sign.
+              </p>
+            </article>
+
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4a1 1 0 0 1-1-1z"/><path d="M21 16v-2a4 4 0 0 0-4-4h-5"/><path d="M16 19a3 3 0 0 0 3-3V8a3 3 0 0 0-6 0v8a3 3 0 0 0 3 3z"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">Personal support</h3>
+              <p class="mt-3 text-base text-ink-600">
+                You talk to Alex — not a call center. I keep you updated on design, permits, LADWP/SCE paperwork, and installation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LADWP vs SCE SEGMENTED / TABS SECTION -->
+      <section id="utilities" class="bg-sky-50 py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-3xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-sky-700">Choose your utility</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">How Propel works for LADWP vs. SCE</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              Propel is available in select states and utility territories. The value of solar and batteries depends on your utility's net metering rules — here is how it differs in Los Angeles.
+            </p>
+          </div>
+
+          <!-- Accessible tabs -->
+          <div class="mt-10">
+            <div
+              role="tablist"
+              aria-label="Select your electric utility"
+              class="mx-auto flex max-w-md rounded-2xl bg-white p-1.5 shadow-card ring-1 ring-sky-200"
+            >
+              <button
+                id="tab-ladwp"
+                role="tab"
+                type="button"
+                aria-selected="true"
+                aria-controls="panel-ladwp"
+                tabindex="0"
+                class="flex-1 rounded-xl bg-sky-700 px-4 py-3 text-sm font-bold text-white transition"
+              >
+                LADWP
+              </button>
+              <button
+                id="tab-sce"
+                role="tab"
+                type="button"
+                aria-selected="false"
+                aria-controls="panel-sce"
+                tabindex="-1"
+                class="flex-1 rounded-xl bg-transparent px-4 py-3 text-sm font-bold text-ink-700 transition hover:bg-sky-50"
+              >
+                SCE
+              </button>
+            </div>
+
+            <!-- Panel LADWP -->
+            <div
+              id="panel-ladwp"
+              role="tabpanel"
+              aria-labelledby="tab-ladwp"
+              class="mt-8"
+            >
+              <div class="grid gap-6 lg:grid-cols-2">
+                <div class="rounded-3xl border border-sky-200 bg-white p-7 shadow-card">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-sky-800">
+                    LADWP · Retail NEM
+                  </span>
+                  <h3 class="mt-4 text-2xl font-bold text-ink-900">
+                    Your exported solar is still valuable.
+                  </h3>
+                  <p class="mt-3 text-base text-ink-700">
+                    LADWP has not moved to NEM 3.0. Under traditional net energy metering, exported kWh is credited at roughly the retail rate (~28¢/kWh) — close to what you pay to buy electricity.
+                  </p>
+                  <ul class="mt-4 space-y-2 text-sm text-ink-700">
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Export credit: ~28¢/kWh retail NEM</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Propel expanded to LADWP territory in July 2026</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> TPO / lease projects require LADWP Solar Lease Compliance Form (SLCF)</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Battery adds backup power and evening self-consumption</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-3xl border border-solar-200 bg-solar-50/70 p-7">
+                  <h3 class="text-lg font-bold text-ink-900">What this means for your Propel decision</h3>
+                  <p class="mt-3 text-base text-ink-700">
+                    In LADWP, the economics work even without relying solely on a battery, because export is credited at retail. Propel adds a lower prepaid rate, a 0% escalator, and automatic ownership after year 5. A battery is a smart addition for backup and evening use — not the only reason the system pays off.
+                  </p>
+                  <p class="mt-4 text-sm text-ink-700">
+                    We prepare the SLCF with you before submission and confirm your address eligibility with LADWP.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel SCE -->
+            <div
+              id="panel-sce"
+              role="tabpanel"
+              aria-labelledby="tab-sce"
+              class="mt-8 hidden"
+            >
+              <div class="grid gap-6 lg:grid-cols-2">
+                <div class="rounded-3xl border border-sky-200 bg-white p-7 shadow-card">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-sky-800">
+                    SCE · NEM 3.0
+                  </span>
+                  <h3 class="mt-4 text-2xl font-bold text-ink-900">
+                    In NEM 3.0, the battery is the economics.
+                  </h3>
+                  <p class="mt-3 text-base text-ink-700">
+                    SCE uses Net Billing Tariff (NEM 3.0). Midday export is credited at only ~5–9¢/kWh, while retail rates are ~34–35¢/kWh and peak hours (4–9 PM) are the most expensive.
+                  </p>
+                  <ul class="mt-4 space-y-2 text-sm text-ink-700">
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Export credit: ~5–9¢/kWh midday</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Retail rate: ~34–35¢/kWh</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Peak window: 4–9 PM</li>
+                    <li class="flex gap-2"><span class="font-bold text-sky-700">•</span> Battery stores midday solar for evening use</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-3xl border border-solar-200 bg-solar-50/70 p-7">
+                  <h3 class="text-lg font-bold text-ink-900">What this means for your Propel decision</h3>
+                  <p class="mt-3 text-base text-ink-700">
+                    Selling midday solar to SCE for 5–9¢ makes little sense when evening power costs 34–35¢. Propel with Enphase battery storage lets you keep and use your own solar when it is worth the most — making the system financially meaningful under NEM 3.0.
+                  </p>
+                  <p class="mt-4 text-sm text-ink-700">
+                    We confirm your SCE rate plan, battery sizing, and Propel eligibility for your address before you sign.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="mt-6 text-center text-xs text-ink-600">
+            Utility rates and NEM rules are illustrative and may change. We confirm current tariffs and program availability for your address before you sign.
+          </p>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-sky-700">How Propel works</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">From today's utility bill to ownership in 5 years</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              Propel Pre-Paid is a prepaid third-party ownership (TPO) program administered by SolSource Solutions and Concert Finance / TriBeam, launched in February 2026 in CA, TX, AZ, and ME.
+            </p>
+          </div>
+
+          <ol class="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-sky-50 text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">1</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">You qualify for Propel</h3>
+              <p class="mt-2 text-base text-ink-600">Share your address, electric bill, utility (LADWP or SCE), and roof details. We verify utility territory, roof condition, and soft-pull credit eligibility (typically FICO ~660+).</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-sky-50 text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">2</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">You prepay at a discount</h3>
+              <p class="mt-2 text-base text-ink-600">Your prepaid amount is up to 30–40% below cash price (varies by system size, battery, equipment, and location). If you prefer not to pay all cash, partner financing (TriBeam / Concert Finance) can cover it.</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-sky-50 text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">3</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">Evolution Energy installs &amp; maintains</h3>
+              <p class="mt-2 text-base text-ink-600">During years 1–5, the system is owned by the tax-equity owner. They claim the commercial 48E credit and handle maintenance, monitoring, insurance, and roof damage. Projects use Enphase microinverters, Enphase batteries, and approved panels (Hanwha Qcells, Silfab, or REC).</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-sky-50 text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">4</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">Year 5: ownership transfers to you</h3>
+              <p class="mt-2 text-base text-ink-600">After the 5-year compliance period, the system becomes yours automatically under the program terms. No monthly solar lease payment, no utility-style escalator — just clean energy and long-term savings.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- EQUIPMENT BLOCK -->
+      <section id="equipment" class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Equipment requirements</p>
+              <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">Built on Enphase, with approved panels</h2>
+              <p class="mt-4 text-lg text-ink-700">
+                Propel Pre-Paid projects must be designed with Enphase microinverters and Enphase battery storage, together with solar panels from approved manufacturers such as Hanwha Qcells, Silfab Solar, or REC Solar.
+              </p>
+              <p class="mt-4 text-base text-ink-600">
+                Evolution Energy installs Enphase equipment. If your roof already has equipment from another brand, we’ll check whether Propel is still an option — or recommend a financing path that fits your system. Ask Alex to confirm equipment eligibility before you sign.
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-sky-200 bg-sky-50 p-5">
+                <h3 class="text-base font-bold text-ink-900">Inverters &amp; storage</h3>
+                <p class="mt-2 text-sm text-ink-700">Enphase microinverters and Enphase batteries are required for Propel projects.</p>
+              </div>
+              <div class="rounded-2xl border border-solar-200 bg-solar-50 p-5">
+                <h3 class="text-base font-bold text-ink-900">Approved panels</h3>
+                <p class="mt-2 text-sm text-ink-700">Hanwha Qcells, Silfab Solar, or REC Solar (per program AVL).</p>
+              </div>
+              <div class="rounded-2xl border border-gray-200 bg-white p-5 sm:col-span-2">
+                <h3 class="text-base font-bold text-ink-900">Existing system or another brand?</h3>
+                <p class="mt-2 text-sm text-ink-700">
+                  We confirm eligibility before you sign. Not every project qualifies for Propel, and we’ll tell you honestly if another option fits better.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPARISON TABLE -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Compare your options</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">Propel Pre-Paid TPO vs. Cash vs. Traditional Loan</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              How Pre-Paid TPO stacks up on upfront cost, ownership, tax credits, and monthly cash flow in 2026.
+            </p>
+          </div>
+
+          <div class="mt-10 overflow-x-auto rounded-3xl border border-gray-200 shadow-card">
+            <table class="min-w-full divide-y divide-gray-200 text-left text-sm">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Feature</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-solar-800">Propel Pre-Paid TPO</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Cash Purchase</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Traditional Solar Loan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Upfront cost</td>
+                  <td class="px-5 py-4 bg-solar-50/70 font-medium text-ink-900">Up to 30–40% lower prepay*; can be financed via partner loan</td>
+                  <td class="px-5 py-4 text-ink-700">Full system price upfront</td>
+                  <td class="px-5 py-4 text-ink-700">$0 down, full loan amount</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Ownership years 1–5</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Third-party owner (SolSource / tax-equity)</td>
+                  <td class="px-5 py-4 text-ink-700">You immediately</td>
+                  <td class="px-5 py-4 text-ink-700">You immediately</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Ownership after year 5</td>
+                  <td class="px-5 py-4 bg-solar-50/70 font-bold text-ink-900">Transfers to you automatically</td>
+                  <td class="px-5 py-4 text-ink-700">You</td>
+                  <td class="px-5 py-4 text-ink-700">You</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Federal tax credit</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Owner claims commercial 48E — no IRS paperwork for you</td>
+                  <td class="px-5 py-4 text-ink-700">Residential 25D ended Dec 31, 2025 — no credit</td>
+                  <td class="px-5 py-4 text-ink-700">Residential 25D ended Dec 31, 2025 — no credit</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Monthly payment / bill</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Fixed lower rate; 0% escalator; loan payment below utility bill</td>
+                  <td class="px-5 py-4 text-ink-700">$0 after payoff (high upfront)</td>
+                  <td class="px-5 py-4 text-ink-700">Loan payment + residual utility; typically higher than Propel</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Maintenance &amp; insurance</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Covered by owner during first 5 years</td>
+                  <td class="px-5 py-4 text-ink-700">Your responsibility / cost</td>
+                  <td class="px-5 py-4 text-ink-700">Your responsibility (unless added)</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Credit check</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Soft pull, typically FICO ~660+</td>
+                  <td class="px-5 py-4 text-ink-700">None / minimal</td>
+                  <td class="px-5 py-4 text-ink-700">Hard pull, credit dependent</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Equipment</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Enphase microinverters &amp; batteries + approved panels</td>
+                  <td class="px-5 py-4 text-ink-700">Any compatible equipment</td>
+                  <td class="px-5 py-4 text-ink-700">Any compatible equipment</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-4 text-xs text-ink-600">
+            * Savings of up to 30–40% vs. cash price vary by system size, battery, equipment package, location, utility, and current program terms. This is not a guaranteed discount. Final pricing and eligibility are confirmed after site review, equipment check, and financing approval.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6">
+          <div class="text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Common concerns</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">Straight answers, no fine print</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              The questions homeowners ask before signing. Here’s how Propel works.
+            </p>
+          </div>
+
+          <div class="mt-10 space-y-3">
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">What happens after 5 years? Does the system become mine?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                Yes. Under Propel’s Pre-Paid TPO structure, ownership transfers to you automatically after the 5-year compliance period. If you financed the prepayment with a partner loan, your loan payment continues until that loan is paid off — but the solar lease obligation is done, and your payment remains below what the utility would charge.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Do I need Enphase equipment to use Propel?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                Yes. Propel projects must use Enphase microinverters and Enphase battery storage, plus panels from approved manufacturers such as Hanwha Qcells, Silfab Solar, or REC Solar. Evolution Energy installs Enphase equipment. If you already have different equipment, we’ll check whether another financing option fits better.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Is Propel available where I live?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                Propel launched in February 2026 in select states including California, Texas, Arizona, and Maine. Availability can also depend on your utility (LADWP, SCE, or another provider), project type, and current program rules. Propel expanded to LADWP territory in July 2026. We confirm availability for your address before you sign.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">What credit score do I need?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                Propel typically requires a FICO score of about 660+, depending on current program rules and financing partner (TriBeam / Concert Finance). Financing uses a soft credit pull. Alex can pre-check your situation before you submit a full application.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Do I need to claim any federal tax credit?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. Because the system is owned by a third party during the first 5 years, the owner claims the commercial 48E tax credit and handles depreciation and IRS compliance. You receive the reduced prepaid rate — no tax forms, no filings, no risk of unused credit.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">What if I sell my house in 5 years?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                The agreement is designed to transfer with the home. If you sell before year 5, the buyer assumes the remaining prepaid term and inherits the lower rate — a selling point, not a burden. If you sell after year 5, the system is already yours and conveys with the property.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Do I pay for hail damage or roof repairs?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. During the ownership period, insurance, monitoring, maintenance, and damage repair are covered by the system owner. You never climb on the roof or pay out of pocket for hail damage to the panels.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Is the discount only for the first year, then rates jump?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. Propel’s Pre-Paid TPO uses a fixed prepaid rate with a 0% escalator — there is no annual utility-style rate hike. By contrast, utility rates in California have historically climbed 4–6% per year, which is why the long-term savings gap widens over 25 years.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CALCULATOR & FORM -->
+      <section id="calculator" class="bg-gradient-to-b from-white to-solar-50 py-16 sm:py-24">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6">
+          <div class="text-center">
+            <p class="inline-flex items-center gap-2 rounded-full bg-solar-100 px-4 py-1.5 text-sm font-semibold text-solar-800">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .962 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.962 0z"/></svg>
+              Free estimate · 15-minute callback
+            </p>
+            <h2 class="mt-4 text-3xl font-bold text-ink-900 sm:text-4xl">How much can Propel save you?</h2>
+            <p class="mt-3 text-lg text-ink-600">
+              Slide to your average monthly utility bill — choose LADWP or SCE — and see estimated system size, prepay, financed payment, and 25-year savings.
+            </p>
+          </div>
+
+          <div class="mt-10 overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-card">
+            <!-- v3 light gradient with high contrast text -->
+            <div class="bg-gradient-to-r from-sky-600 to-sky-700 px-6 py-8 text-center text-white sm:px-10">
+              <p class="text-sm font-medium uppercase tracking-wide text-white">Your monthly utility bill</p>
+              <p class="mt-1 text-4xl font-bold sm:text-5xl">$<span id="bill-value">280</span></p>
+
+              <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+                <div class="text-left sm:text-center">
+                  <p class="text-xs text-sky-50">Est. system</p>
+                  <p class="text-xl font-bold"><span id="est-kw">7.5</span> kW</p>
+                </div>
+                <div class="text-right sm:text-center">
+                  <p class="text-xs text-sky-50">Est. prepay*</p>
+                  <p class="text-xl font-bold">$<span id="est-prepay">15,120</span></p>
+                </div>
+                <div class="text-left sm:text-center">
+                  <p class="text-xs text-sky-50">Est. loan / mo*</p>
+                  <p class="text-xl font-bold">$<span id="est-loan">140</span></p>
+                </div>
+                <div class="text-right sm:text-center">
+                  <p class="text-xs text-sky-50">25-yr savings*</p>
+                  <p class="text-xl font-bold text-solar-100">$<span id="est-25yr">90,000</span></p>
+                </div>
+              </div>
+              <p id="utility-note" class="mt-4 text-xs text-sky-50">
+                LADWP assumptions: retail NEM export ~28¢/kWh; sizing ~450 annual $ per kW.
+              </p>
+            </div>
+
+            <div class="px-6 py-8 sm:px-10">
+              <form id="lead-form" action="#" method="post" novalidate>
+                <div class="mb-5">
+                  <label for="utility-select" class="block text-sm font-semibold text-ink-800">
+                    Your electric utility
+                  </label>
+                  <select
+                    id="utility-select"
+                    name="utility"
+                    autocomplete="off"
+                    class="mt-2 w-full rounded-xl border border-ink-500 bg-white px-4 py-3.5 text-base text-ink-900 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                  >
+                    <option value="ladwp" selected>LADWP (Los Angeles Department of Water and Power)</option>
+                    <option value="sce">SCE (Southern California Edison)</option>
+                  </select>
+                </div>
+
+                <label for="bill-slider" class="block text-sm font-semibold text-ink-800">
+                  Average monthly electric bill: $<span id="bill-label">280</span>
+                </label>
+                <input
+                  id="bill-slider"
+                  type="range"
+                  min="150"
+                  max="500"
+                  step="5"
+                  value="280"
+                  class="mt-3 w-full cursor-pointer"
+                  aria-describedby="bill-range-hint"
+                />
+                <div class="mt-1 flex justify-between text-xs text-ink-600">
+                  <span>$150</span>
+                  <span id="bill-range-hint">Drag to adjust</span>
+                  <span>$500</span>
+                </div>
+
+                <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="zip" class="block text-sm font-semibold text-ink-800">
+                      ZIP code <span class="text-red-700" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="zip"
+                      name="zip"
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="postal-code"
+                      required
+                      placeholder="e.g. 90241"
+                      class="mt-2 w-full rounded-xl border border-ink-500 bg-white px-4 py-3.5 text-base text-ink-900 placeholder:text-ink-600 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                      aria-required="true"
+                      aria-describedby="zip-error"
+                    />
+                    <p id="zip-error" role="alert" class="mt-2 hidden text-sm font-medium text-red-700"></p>
+                  </div>
+
+                  <div>
+                    <label for="phone" class="block text-sm font-semibold text-ink-800">
+                      Phone number <span class="text-red-700" aria-hidden="true">*</span>
+                    </label>
+                    <div class="relative mt-2">
+                      <svg class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        autocomplete="tel"
+                        required
+                        placeholder="Your phone"
+                        class="w-full rounded-xl border border-ink-500 bg-white py-3.5 pl-12 pr-4 text-base text-ink-900 placeholder:text-ink-600 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="phone-error"
+                      />
+                    </div>
+                    <p id="phone-error" role="alert" class="mt-2 hidden text-sm font-medium text-red-700"></p>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <label for="credit-tier" class="block text-sm font-semibold text-ink-800">
+                    Estimated credit tier (soft pull, typically FICO ~660+)
+                  </label>
+                  <select
+                    id="credit-tier"
+                    name="credit-tier"
+                    autocomplete="off"
+                    class="mt-2 w-full rounded-xl border border-ink-500 bg-white px-4 py-3.5 text-base text-ink-900 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                  >
+                    <option value="excellent">Excellent (720+)</option>
+                    <option value="good" selected>Good (680–719)</option>
+                    <option value="fair">Fair (660–679)</option>
+                    <option value="below">Below 660 / not sure</option>
+                  </select>
+                </div>
+
+                <button
+                  type="submit"
+                  class="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-solar-400 px-7 py-4 text-base font-bold text-ink-900 shadow-warm transition-all hover:bg-solar-300 hover:shadow-lg sm:w-auto"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .962 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.962 0z"/></svg>
+                  Check my Propel savings
+                </button>
+
+                <div id="form-success" role="status" class="mt-6 hidden rounded-2xl border border-green-300 bg-green-50 p-5 text-center">
+                  <svg class="mx-auto h-12 w-12 text-green-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                  <p class="mt-3 text-lg font-bold text-ink-900">Thank you!</p>
+                  <p class="mt-1 text-base text-ink-700">Alex will call you within 15 minutes with your exact Propel prepay and financing options.</p>
+                </div>
+
+                <p class="mt-4 flex items-start gap-2 text-sm text-ink-600">
+                  <svg class="mt-0.5 h-4 w-4 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                  Preliminary estimate only. Actual savings depend on site inspection, utility territory, equipment, and financing terms. Data shared with OpenSolar and Alex.
+                </p>
+              </form>
+
+              <!-- ====== OPENSOLAR WIDGET (auto-inline, clean) ====== -->
+              <div id="opensolar-widget" class="mt-8 rounded-2xl border border-sky-200 bg-sky-50 p-6 text-center">
+                <h3 class="text-lg font-bold text-ink-900">Want an exact engineering design?</h3>
+                <p class="mt-1 text-sm text-ink-700">
+                  Fill out the quick form below — Alex will prepare a precise Propel proposal for your roof, utility, and equipment package.
+                </p>
+                <div class="mx-auto mt-4 max-w-xl">
+                  <script
+                    id="opensolar_lead_capture"
+                    type="text/javascript"
+                    src="https://api.opensolar.com/api/lead_capture_widget/345e23c20f9d484fbde4a98efd12187c"
+                  ></script>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-ink-900 text-gray-300">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="grid gap-10 md:grid-cols-3">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-2 font-bold text-white">
+              <span class="grid h-9 w-9 place-items-center rounded-xl bg-solar-700 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              </span>
+              <span class="text-lg">Alex · Solar Expert</span>
+            </div>
+            <p class="mt-4 max-w-xl text-sm leading-relaxed text-gray-300">
+              Alex is an independent sales manager. Installation and warranty by Evolution Energy (Downey, CA; CSLB #944493). Propel Pre-Paid TPO terms are subject to contract with the system owner (SolSource Solutions) and financing partner (TriBeam / Concert Finance). This site is not the official company website.
+            </p>
+            <p class="mt-3 max-w-xl text-sm leading-relaxed text-gray-300">
+              Alex is an independent contractor. All contracts are with Evolution Energy. This site does not collect or store personal data except for the purpose of lead generation.
+            </p>
+            <p class="mt-3 max-w-xl text-xs leading-relaxed text-gray-400">
+              Savings estimates are illustrative and not guaranteed. Discounts up to 30–40% depend on state, utility, system size, battery, equipment package, and credit tier. Soft-pull credit check typically requires minimum FICO around 660+. Ownership transfers after the 5-year compliance period. Propel projects require Enphase microinverters and batteries, plus approved panels.
+            </p>
+          </div>
+
+          <nav aria-label="Legal" class="md:justify-self-end">
+            <p class="text-sm font-semibold uppercase tracking-wide text-gray-400">Legal</p>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#privacy-policy" class="text-gray-200 underline-offset-2 hover:text-white hover:underline">Privacy Policy</a></li>
+              <li><a href="#accessibility-statement" class="text-gray-200 underline-offset-2 hover:text-white hover:underline">Accessibility Statement</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Accessible inline legal details -->
+        <div class="mt-8 grid gap-4 md:grid-cols-2">
+          <details id="privacy-policy" class="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-gray-300">
+            <summary class="cursor-pointer font-semibold text-white">Privacy Policy (summary)</summary>
+            <p class="mt-3 leading-relaxed">
+              Information submitted through this site (name, ZIP code, phone, utility, bill range, credit tier estimate) is used to evaluate solar and Propel Pre-Paid eligibility and to contact you. Form submissions may be processed by OpenSolar and shared with Alex and Evolution Energy. We do not sell personal information. For privacy requests or deletion, contact Alex through the form on this page.
+            </p>
+          </details>
+
+          <details id="accessibility-statement" class="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-gray-300">
+            <summary class="cursor-pointer font-semibold text-white">Accessibility Statement</summary>
+            <p class="mt-3 leading-relaxed">
+              This site is designed to meet WCAG 2.1 Level AA: high color contrast, keyboard-accessible controls, visible focus indicators, semantic headings, form labels and error announcements, and reduced-motion support. Third-party embedded forms (OpenSolar) may have their own accessibility limitations. If you encounter an accessibility barrier, please contact Alex and we will provide an alternative way to get the information or submit a request.
+            </p>
+          </details>
+        </div>
+
+        <div class="mt-10 border-t border-white/10 pt-6 text-sm text-gray-400">
+          <p>&copy; <span id="year">2026</span> Alex — Solar Expert. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- TRUST MODAL -->
+    <dialog
+      id="trust-modal"
+      class="m-auto w-[92vw] max-w-lg rounded-2xl border border-gray-200 bg-white p-0 text-ink-800 shadow-card backdrop:bg-ink-900/60"
+      aria-labelledby="trust-modal-title"
+    >
+      <div class="flex items-start justify-between gap-4 border-b border-gray-100 px-5 py-4">
+        <div>
+          <h2 id="trust-modal-title" class="text-lg font-bold text-ink-900"></h2>
+          <p id="trust-modal-subtitle" class="mt-1 text-sm text-ink-600"></p>
+        </div>
+        <button
+          type="button"
+          id="trust-modal-close"
+          class="rounded-lg px-2 py-1 text-xl font-bold leading-none text-ink-700 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
+          aria-label="Close dialog"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="px-5 py-4 text-sm text-ink-700">
+        <p id="trust-modal-body"></p>
+
+        <div class="mt-4 rounded-xl bg-sky-50 p-3 text-xs text-ink-700 ring-1 ring-sky-200">
+          <p id="trust-modal-note"></p>
+        </div>
+
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a
+            id="trust-modal-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-full bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
+          >
+            Open profile
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+
+          <button
+            type="button"
+            id="trust-modal-dismiss"
+            class="inline-flex items-center justify-center rounded-full border border-ink-500 px-5 py-2.5 text-sm font-semibold text-ink-800 hover:bg-gray-50"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script>
+      (function () {
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        /* ---------- UTILITY TABS (LADWP / SCE) ---------- */
+        var tabLadwp = document.getElementById('tab-ladwp');
+        var tabSce = document.getElementById('tab-sce');
+        var panelLadwp = document.getElementById('panel-ladwp');
+        var panelSce = document.getElementById('panel-sce');
+        var utilitySelect = document.getElementById('utility-select');
+        var utilityNote = document.getElementById('utility-note');
+
+        function activateTab(which) {
+          var isLadwp = which === 'ladwp';
+
+          tabLadwp.setAttribute('aria-selected', isLadwp ? 'true' : 'false');
+          tabSce.setAttribute('aria-selected', isLadwp ? 'false' : 'true');
+          tabLadwp.tabIndex = isLadwp ? 0 : -1;
+          tabSce.tabIndex = isLadwp ? -1 : 0;
+
+          tabLadwp.className = isLadwp
+            ? 'flex-1 rounded-xl bg-sky-700 px-4 py-3 text-sm font-bold text-white transition'
+            : 'flex-1 rounded-xl bg-transparent px-4 py-3 text-sm font-bold text-ink-700 transition hover:bg-sky-50';
+          tabSce.className = !isLadwp
+            ? 'flex-1 rounded-xl bg-sky-700 px-4 py-3 text-sm font-bold text-white transition'
+            : 'flex-1 rounded-xl bg-transparent px-4 py-3 text-sm font-bold text-ink-700 transition hover:bg-sky-50';
+
+          panelLadwp.classList.toggle('hidden', !isLadwp);
+          panelSce.classList.toggle('hidden', isLadwp);
+
+          utilitySelect.value = which;
+          updateCalc();
+        }
+
+        tabLadwp.addEventListener('click', function () { activateTab('ladwp'); });
+        tabSce.addEventListener('click', function () { activateTab('sce'); });
+
+        [tabLadwp, tabSce].forEach(function (tab) {
+          tab.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+              e.preventDefault();
+              var next = tab === tabLadwp ? tabSce : tabLadwp;
+              next.focus();
+              activateTab(next === tabLadwp ? 'ladwp' : 'sce');
+            }
+          });
+        });
+
+        /* ---------- CALCULATOR ---------- */
+        var slider = document.getElementById('bill-slider');
+        var billValue = document.getElementById('bill-value');
+        var billLabel = document.getElementById('bill-label');
+        var estKw = document.getElementById('est-kw');
+        var estPrepay = document.getElementById('est-prepay');
+        var estLoan = document.getElementById('est-loan');
+        var est25yr = document.getElementById('est-25yr');
+
+        function updateCalc() {
+          var bill = Number(slider.value);
+          var utility = utilitySelect.value;
+          var annualUtility = bill * 12;
+
+          // SCE retail ~34-35¢ vs LADWP ~28¢ -> fewer kW needed for same bill in SCE
+          var divisor = utility === 'sce' ? 560 : 450;
+          var kw = annualUtility / divisor;
+          var prepay = kw * 2000;
+          var loanMonthly = prepay * 0.00927;
+
+          var utility25 = annualUtility * ((Math.pow(1.045, 25) - 1) / 0.045);
+          var propel25 = loanMonthly * 12 * 15;
+          var savings25 = Math.max(0, utility25 - propel25);
+
+          billValue.textContent = bill;
+          billLabel.textContent = bill;
+          estKw.textContent = kw.toFixed(1);
+          estPrepay.textContent = Math.round(prepay).toLocaleString('en-US');
+          estLoan.textContent = Math.round(loanMonthly).toLocaleString('en-US');
+          est25yr.textContent = Math.round(savings25).toLocaleString('en-US');
+
+          slider.setAttribute('aria-valuetext', '$' + bill + ' per month');
+          utilityNote.textContent =
+            utility === 'sce'
+              ? 'SCE (NEM 3.0) assumptions: ~34–35¢/kWh retail, ~5–9¢/kWh midday export; battery strongly recommended for economics.'
+              : 'LADWP assumptions: retail NEM export ~28¢/kWh; sizing ~450 annual $ per kW.';
+        }
+
+        slider.addEventListener('input', updateCalc);
+        utilitySelect.addEventListener('change', function () {
+          activateTab(utilitySelect.value);
+        });
+        updateCalc();
+
+        /* ---------- FORM VALIDATION ---------- */
+        var form = document.getElementById('lead-form');
+        var phoneInput = document.getElementById('phone');
+        var phoneError = document.getElementById('phone-error');
+        var zipInput = document.getElementById('zip');
+        var zipError = document.getElementById('zip-error');
+        var success = document.getElementById('form-success');
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var digits = phoneInput.value.replace(/\D/g, '');
+          var zipDigits = zipInput.value.replace(/\D/g, '');
+          var valid = true;
+
+          if (digits.length < 10) {
+            phoneError.textContent = 'Please enter a valid phone number (at least 10 digits).';
+            phoneError.classList.remove('hidden');
+            phoneInput.setAttribute('aria-invalid', 'true');
+            valid = false;
+          } else {
+            phoneError.classList.add('hidden');
+            phoneInput.setAttribute('aria-invalid', 'false');
+          }
+
+          if (zipDigits.length !== 5) {
+            zipError.textContent = 'Please enter a 5-digit ZIP code.';
+            zipError.classList.remove('hidden');
+            zipInput.setAttribute('aria-invalid', 'true');
+            valid = false;
+          } else {
+            zipError.classList.add('hidden');
+            zipInput.setAttribute('aria-invalid', 'false');
+          }
+
+          if (!valid) {
+            if (digits.length < 10) phoneInput.focus();
+            else zipInput.focus();
+            return;
+          }
+
+          success.classList.remove('hidden');
+          form.querySelector('button[type="submit"]').blur();
+        });
+
+        /* ---------- TRUST MODAL ---------- */
+        var modal = document.getElementById('trust-modal');
+        if (modal && typeof modal.showModal === 'function') {
+          var titleEl = document.getElementById('trust-modal-title');
+          var subtitleEl = document.getElementById('trust-modal-subtitle');
+          var bodyEl = document.getElementById('trust-modal-body');
+          var noteEl = document.getElementById('trust-modal-note');
+          var linkEl = document.getElementById('trust-modal-link');
+          var closeBtn = document.getElementById('trust-modal-close');
+          var dismissBtn = document.getElementById('trust-modal-dismiss');
+
+          var data = {
+            energysage: {
+              title: '5.0 ★ on EnergySage · 127 reviews',
+              subtitle: 'Verified installer profile on EnergySage',
+              body: 'Evolution Energy maintains a 5.0-star rating across 127 verified EnergySage reviews. EnergySage screens installers for licensing, insurance, and track record before they can quote.',
+              note: 'EnergySage reviews come from homeowners who received proposals through the platform.',
+              linkText: 'View EnergySage profile',
+              href: 'https://www.energysage.com/' /* замените на точную ссылку профиля Evolution Energy */
+            },
+            elite: {
+              title: 'Elite Installer · Screened & Verified',
+              subtitle: 'Highest verification tier on EnergySage',
+              body: 'Elite Installer status requires an active California contractor license, general liability and workers’ compensation insurance, and a strong customer review history on EnergySage.',
+              note: 'License: California licensed and bonded electrical contractor, CSLB #944493.',
+              linkText: 'Verify CSLB license #944493',
+              href: 'https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseLookup.aspx'
+            },
+            google: {
+              title: '4.5 ★ on Google · 63 reviews',
+              subtitle: 'Local customer reviews',
+              body: 'Evolution Energy holds a 4.5-star Google rating across 63 reviews from local homeowners.',
+              note: 'Google ratings are updated manually or periodically on this site.',
+              linkText: 'View Google reviews',
+              href: 'https://www.google.com/search?q=Evolution+Energy+solar+Downey+CA+reviews'
+            }
+          };
+
+          var lastTrigger = null;
+
+          function openModal(key, trigger) {
+            var item = data[key];
+            if (!item) return;
+            lastTrigger = trigger || null;
+            titleEl.textContent = item.title;
+            subtitleEl.textContent = item.subtitle;
+            bodyEl.textContent = item.body;
+            noteEl.textContent = item.note;
+            linkEl.textContent = item.linkText;
+            linkEl.href = item.href;
+            modal.showModal();
+            closeBtn.focus();
+          }
+
+          function closeModal() {
+            modal.close();
+          }
+
+          document.querySelectorAll('[data-trust]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              openModal(btn.getAttribute('data-trust'), btn);
+            });
+          });
+
+          closeBtn.addEventListener('click', closeModal);
+          dismissBtn.addEventListener('click', closeModal);
+
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeModal();
+          });
+
+          modal.addEventListener('close', function () {
+            if (lastTrigger) lastTrigger.focus();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
